@@ -107,3 +107,25 @@ Se publicaron Bonsai 2.5 27B y la ampliación de CloudFormation, anunciados el 2
 ### Lección editorial
 
 Mantener la búsqueda transversal de modelos comprimidos y contrastar los anuncios con las fichas de pesos descargables, distinguiendo tamaño de pesos de memoria total de ejecución.
+
+---
+
+## 2026-12-03
+
+### Cobertura revisada
+
+Se contrastaron las novedades del 26 de noviembre al 2 de diciembre con el inventario de noticias, el resumen de re:Invent, los anuncios de Google y Mistral, el changelog de Kiro y el catálogo de OpenRouter. Se revisó el historial de AWS y las noticias del repositorio como comprobación retrospectiva de infraestructura y herramientas para agentes. S3 Files, Amazon Ergo, el enrutamiento de Bedrock Gateway, Athena con DuckDB y el lanzamiento de GLM-5.4 ya tenían ficha. No quedaban candidatos ni entradas de seguimiento vigentes al iniciar la revisión.
+
+### Resultado
+
+Se incorporaron Gemini 4 Live y Live Translate, AWS Greenlight, AWS Continuum para la cadena de suministro, Clipstral y Kiro Crew compartido. La función de cadena de suministro de Continuum es distinta de la de análisis de código cubierta en octubre. Gemini queda como noticia principal por la disponibilidad anunciada para desarrolladores.
+
+### Descartes y límites
+
+- La ficha de GLM-5.4 en OpenRouter no basta por sí sola para justificar otra noticia sobre el modelo.
+- Los anuncios de NVIDIA que aún no constituyen una disponibilidad comprobada no se trataron como lanzamientos. Project C2 queda fuera de esta edición: acceso restringido y sin priorizarlo frente a las cinco incorporaciones.
+- La revisión retrospectiva fue selectiva; no pretende ser una comprobación exhaustiva de todos los lanzamientos del año.
+
+### Lección editorial
+
+Una selección preliminar no equivale a cerrar una edición. Conviene verificar y publicar las piezas de mayor impacto antes de ampliar la búsqueda, y distinguir una edición vacía tras una revisión completa de una que quedó a medias.
