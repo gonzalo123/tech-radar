@@ -129,3 +129,21 @@ Se incorporaron Gemini 4 Live y Live Translate, AWS Greenlight, AWS Continuum pa
 ### Lección editorial
 
 Una selección preliminar no equivale a cerrar una edición. Conviene verificar y publicar las piezas de mayor impacto antes de ampliar la búsqueda, y distinguir una edición vacía tras una revisión completa de una que quedó a medias.
+
+---
+
+## 2026-12-10
+
+### Cobertura revisada
+
+Se contrastaron los anuncios del 3 al 9 de diciembre con el contenido de `src/content/news/`, las notas oficiales de Anthropic, Meta y Cohere, y una búsqueda transversal de modelos y herramientas. MiniMax M4, Qwen4-35B-A3B, Strands Box, Chronos-3 y Amplify Gen 3 con PostgreSQL ya tenían noticia. La edición del día 10 cubrió Gemini Enterprise/Minis, Codex CLI 0.175 y DR Tulu 2. Las entradas anteriores de candidatos y seguimiento están caducadas.
+
+### Hallazgo y decisión editorial
+
+- **Prioridad para la próxima edición:** [autorización de agentes de Anthropic](https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants). El 8 de diciembre llegó en beta previa solicitud para Claude Managed Agents en la API de Claude; el 9 se anunció también para la modalidad self-hosted. Permite al agente llamar con identidad propia a un servidor MCP protegido por OAuth. Es distinto de la federación OIDC para entrar en la API de Claude, del proveedor Terraform ya cubierto y de la identidad SPIFFE de AWS. No se verificó equivalencia en Bedrock ni compatibilidad con Swarm.
+- **Segunda revisión:** [Muse Ember 1.1](https://research.meta.ai/blog/muse-ember-1-1) y [Cohere Transcribe 2 / Nano](https://docs.cohere.com/v2/changelog/transcribe-2) aún no tienen ficha. El primero se revisará por disponibilidad y coste, no solo por puntuaciones; los segundos, por su despliegue local con pesos abiertos. No se reabre la edición del 10 para incorporarlos.
+- [Freehand](https://github.com/microsoft/FreeHand/releases/tag/v0.1.0) es una preview experimental del 3 de diciembre: esperar una distribución estable o una prueba reproducible antes de recomendarla. [ReviewBench-M](https://arxiv.org/html/2612.07307v1) aporta un buen contraste entre pruebas verdes y cobertura de la intención de una revisión, pero es un preprint con jueces automatizados, no una tasa de fallos de producción. [A2UI 1.0](https://developers.googleblog.com/en/a2ui-10-build-delightful-fast-reliable-agentic-experiences/) no es un anuncio de esta ventana.
+
+### Lección editorial
+
+Añadir a la revisión semanal una comprobación explícita de cambios en identidad y autorización de agentes. Separar quién autentica la llamada a la API de quién se autentica ante la herramienta, y comprobar en qué producto y modalidad está disponible. Este rastreo selectivo no pretende ser exhaustivo.
