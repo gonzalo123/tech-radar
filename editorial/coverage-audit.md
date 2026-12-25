@@ -147,3 +147,29 @@ Se contrastaron los anuncios del 3 al 9 de diciembre con el contenido de `src/co
 ### Lección editorial
 
 Añadir a la revisión semanal una comprobación explícita de cambios en identidad y autorización de agentes. Separar quién autentica la llamada a la API de quién se autentica ante la herramienta, y comprobar en qué producto y modalidad está disponible. Este rastreo selectivo no pretende ser exhaustivo.
+
+---
+
+## 2026-12-25
+
+### Cobertura revisada
+
+Se contrastaron las ediciones del 18 al 24 de diciembre con rastreadores transversales de lanzamientos y fuentes originales de Tencent, Z.ai, OpenAI, NVIDIA y AWS. GPT-Live 1.2, Gemini Helium, Muse Glimmer 1.5, Prime Intellect 4, Claude Opus/Sonnet 5.6 en AWS, Kimi K3.2 Flash, Dory 2.0 y Voxtral 3.1 ya tenían cobertura. El inventario completo de main (276 artículos antes del rescate) se verificó sin truncamiento. La retrospectiva de infraestructura se centró en AgentCore Policy: la integración nativa con Bedrock Guardrails de junio precede al soporte de terceros de diciembre.
+
+### Resultado
+
+- Publicado Tencent Hy4.1 Flash, anunciado el 24 de diciembre: pesos y variante INT4, distintos del Hy4 de noviembre.
+- Recuperada la disponibilidad general de guardrails de terceros en AgentCore Policy del 1 de diciembre, con guía técnica del 23. No estaba cubierta por las noticias sobre Greenlight, Guardrails con contexto, IAM SPIFFE, Strands Box o el gateway de modelos.
+
+### Candidatas para la siguiente edición
+
+El rescate está limitado a dos artículos. Estas novedades quedan pendientes de selección editorial, no se descartan por antigüedad:
+
+- [GLM-5.4](https://huggingface.co/zai-org/GLM-5.4): los pesos llegaron el 23 de diciembre, después del lanzamiento de noviembre ya cubierto. Contrastar licencia específica y disponibilidad de la variante BF16.
+- [NVIDIA NOCA v0.0.2](https://github.com/NVIDIA/NOCA/releases): el 23 de diciembre añadió integración con Codex y captura incremental de eventos, entre otros cambios. Comprobar requisitos, madurez y aislamiento antes de recomendar su uso.
+- [Generación de sonido en ChatGPT y Codex](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex): nueva capacidad para proyectos creativos; no disponible en la API. Evaluar por su impacto en flujos de desarrollo multimedia.
+- [GPT-6.2 Cyber](https://openai.com/index/introducing-gpt-6-2-cyber/): anuncio del 21 de diciembre, distinto del GPT-6 Cyber cubierto en noviembre; acceso restringido a clientes seleccionados. Evaluar la novedad de disponibilidad en Bedrock y los controles, sin presentarlo como un servicio general.
+
+### Lección editorial
+
+Verificar individualmente los cambios de disponibilidad (pesos, GA, integración real) aunque el producto ya tenga ficha. El nuevo procedimiento de inventario funcionó, pero la edición principal volvió a terminar antes de escribir; el rescate completó las dos piezas prioritarias. Revisar las candidatas anteriores en la próxima edición. La retrospectiva es selectiva, no un inventario exhaustivo de lanzamientos del año.
