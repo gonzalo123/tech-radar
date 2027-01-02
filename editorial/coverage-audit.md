@@ -173,3 +173,27 @@ El rescate está limitado a dos artículos. Estas novedades quedan pendientes de
 ### Lección editorial
 
 Verificar individualmente los cambios de disponibilidad (pesos, GA, integración real) aunque el producto ya tenga ficha. El nuevo procedimiento de inventario funcionó, pero la edición principal volvió a terminar antes de escribir; el rescate completó las dos piezas prioritarias. Revisar las candidatas anteriores en la próxima edición. La retrospectiva es selectiva, no un inventario exhaustivo de lanzamientos del año.
+
+---
+
+## 2027-01-02
+
+### Cobertura del 26 de diciembre al 1 de enero
+
+Se revisaron las 13 noticias de esos siete días y el inventario completo de `main` (291 artículos antes de esta edición). Se contrastaron los catálogos de OpenRouter y Hugging Face, los anuncios de los laboratorios y las publicaciones de los proyectos. De las candidatas del 25 de diciembre ya se cubrieron GLM-5.4, NVIDIA NOCA y la generación de sonido en Codex. [GPT-6.2 Cyber en Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/) sigue limitado a clientes autorizados. Se aplaza hasta que cambien las condiciones de acceso.
+
+### Dos omisiones recuperadas
+
+- [TinyASR](../src/content/news/2027-01-02-tinyasr-apache-licencia-crates.md): el cambio a Apache 2.0 del 29 de diciembre no se refleja en la única versión de crates.io. El manifiesto de Git conserva el mismo número que el paquete publicado.
+- [Grok 5](../src/content/news/2027-01-02-grok-5-beta-api-contexto.md): se pudo consultar el anuncio del 31 de diciembre y contrastarlo con la guía de la API. Se distingue el contexto disponible en beta del anunciado para después y se calcula el efecto del cambio de tarifa.
+
+### Próximas candidatas
+
+- [vLLM-Router 0.2.0](https://github.com/vllm-project/router/releases/tag/v0.2.0), del 31 de diciembre: la planificación opcional puede conservar el servidor que genera la respuesta y volver a elegir el que procesa la entrada en cada turno. No es el modelo MOBIUS-1 de Semantic Router. Las [mediciones del día 28](https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling) corresponden a una compilación experimental, no al paquete publicado.
+- [Qwen-Image-3.5](https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5): la salida RGBA nativa permite obtener transparencias sin recortar el fondo. Priorizar la disponibilidad en la API frente a las demostraciones del fabricante.
+
+### Retrospectiva de doce meses y cambio de método
+
+La revisión de observabilidad de agentes detectó una diferencia sin cubrir en las fichas de Runtime V2, Evaluations y CloudWatch Omni. El [anuncio de AgentCore del 23 de julio](https://aws.amazon.com/about-aws/whats-new/2026/07/amazon-bedrock-agentcore-unified-observability-single-log-group/) citaba ADOT 0.17.1 para reunir trazas y registros por agente. La [guía operativa](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/observability-configure.html) exige 0.18.0 o posterior: las versiones anteriores ignoran el destino y siguen enviando los segmentos a `aws/spans`. Queda como candidata de cobertura recuperada.
+
+En adelante, contrastar cada anuncio con el paquete instalable y la documentación de la versión disponible. Una versión en Git, una compilación experimental y un paquete distribuido pueden describir comportamientos distintos.
